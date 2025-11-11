@@ -1,0 +1,6 @@
+pymupdf
+python-docx
+pyyaml
+sentence-transformers
+faiss-cpu
+langchain
